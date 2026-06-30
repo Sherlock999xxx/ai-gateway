@@ -99,7 +99,7 @@ moka = { version = "0.12.10", features = ["future"] }
 nonempty-collections = "1.0.0"
 openapiv3 = "2.2"
 opentelemetry = { version = "0.29.1" }
-opentelemetry_sdk = { version = "0.29.0", features = ["rt-tokio"] }
+opentelemetry_sdk = { version = "0.32.1", features = ["rt-tokio"] }
 opentelemetry-appender-tracing = "0.29.1"
 opentelemetry-http = "0.29.0"
 opentelemetry-otlp = { version = "0.29.0" }
